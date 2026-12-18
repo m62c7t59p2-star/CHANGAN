@@ -1,0 +1,9 @@
+{
+  "name": "changan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CHANGAN companion PWA for Changan CS55 Plus and StarLine ES96P",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" },
+  "engines": { "node": ">=20" }
+}
