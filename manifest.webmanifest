@@ -1,0 +1,9 @@
+{
+  "name": "CHANGAN",
+  "short_name": "CHANGAN",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101114",
+  "theme_color": "#101114",
+  "description": "CHANGAN vehicle companion app"
+}
