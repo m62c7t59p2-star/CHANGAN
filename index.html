@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101114">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="CHANGAN">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icon.svg">
+  <title>CHANGAN</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101114;--panel:#1b1d22;--muted:#858994;--red:#e23b43;--line:#30323a}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#3b2024 0,#17181d 40%,var(--bg) 75%);color:#f5f5f6;font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh;padding:env(safe-area-inset-top) 18px env(safe-area-inset-bottom)}
+    main{max-width:520px;margin:auto;padding:20px 0 34px}.top{display:flex;justify-content:space-between;align-items:center}.brand{font-size:22px;font-weight:800;letter-spacing:3px}.online{font-size:12px;color:var(--muted);display:flex;gap:7px;align-items:center}.dot{width:8px;height:8px;border-radius:50%;background:#777}
+    h1{font-size:25px;margin:30px 0 4px}.sub{color:var(--muted);font-size:13px}.car{height:205px;display:grid;place-items:center;margin:12px -10px 0}.car svg{width:100%;max-width:440px;filter:drop-shadow(0 18px 22px #0009)}
+    .status{background:linear-gradient(145deg,#22242a,#191a1f);border:1px solid var(--line);border-radius:20px;padding:17px;margin-top:8px}.status-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.status-head b{font-size:15px}.tag{font-size:11px;color:#ff777d;background:#4b2226;padding:6px 9px;border-radius:20px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.metric{border-top:1px solid var(--line);padding-top:12px}.metric strong{font-size:19px;display:block}.metric span{font-size:11px;color:var(--muted)}
+    .section{font-size:14px;font-weight:700;margin:24px 2px 12px}.controls{display:grid;grid-template-columns:1fr 1fr;gap:11px}.control{border:1px solid var(--line);background:#1b1d22;color:#eee;border-radius:16px;padding:17px 12px;text-align:left;min-height:85px}.control .ico{font-size:21px;display:block;margin-bottom:9px}.control b{font-size:13px}.control:disabled{opacity:.55}.notice{font-size:12px;color:#c3a9aa;line-height:1.45;margin-top:14px;padding:12px;border-left:2px solid var(--red);background:#291d20;border-radius:0 10px 10px 0}.foot{text-align:center;color:#666a74;font-size:11px;margin-top:25px}
+  </style>
+</head>
+<body><main>
+  <div class="top"><div class="brand">CHANGAN</div><div class="online"><i class="dot"></i><span id="connection">Проверка связи…</span></div></div>
+  <h1>CS55 PLUS</h1><div class="sub">2023 · Светло-серый металлик</div>
+  <div class="car" aria-label="Силуэт автомобиля"><svg viewBox="0 0 520 230" role="img"><defs><linearGradient id="paint" x2="0" y2="1"><stop stop-color="#e4e6e8"/><stop offset=".48" stop-color="#aeb4bb"/><stop offset="1" stop-color="#656b73"/></linearGradient><linearGradient id="glass" x2="0" y2="1"><stop stop-color="#52606d"/><stop offset="1" stop-color="#171c23"/></linearGradient></defs><ellipse cx="260" cy="188" rx="205" ry="17" fill="#000" opacity=".45"/><path d="M66 151 82 119Q91 105 124 98L176 55Q190 44 214 43L319 43Q341 44 360 62L410 105 448 119Q461 125 465 145L458 166 57 166Z" fill="url(#paint)" stroke="#d7dade" stroke-width="2"/><path d="M139 98 188 59Q197 53 215 53H312Q330 54 343 68L379 101Z" fill="url(#glass)" stroke="#818891" stroke-width="2"/><path d="M257 54V101M126 104H392" stroke="#89919a" stroke-width="2"/><path d="M72 137 112 130 106 145 68 150Z" fill="#f3f5f7"/><path d="M421 128 458 137 461 149 424 145Z" fill="#e63c43"/><path d="M54 158H466" stroke="#363b42" stroke-width="5"/><circle cx="151" cy="164" r="31" fill="#15171b" stroke="#737982" stroke-width="5"/><circle cx="151" cy="164" r="15" fill="#aeb4bb"/><circle cx="151" cy="164" r="5" fill="#343940"/><circle cx="385" cy="164" r="31" fill="#15171b" stroke="#737982" stroke-width="5"/><circle cx="385" cy="164" r="15" fill="#aeb4bb"/><circle cx="385" cy="164" r="5" fill="#343940"/></svg></div>
+  <section class="status"><div class="status-head"><b>Состояние автомобиля</b><span class="tag" id="vehicle-state">НЕТ ДАННЫХ</span></div><div class="metrics"><div class="metric"><strong id="voltage">—</strong><span>Аккумулятор</span></div><div class="metric"><strong id="temperature">—</strong><span>Температура</span></div><div class="metric"><strong id="gps">—</strong><span>GPS</span></div></div></section>
+  <div class="section">Управление</div><div class="controls"><button class="control" disabled><span class="ico">🔒</span><b>Охрана</b></button><button class="control" disabled><span class="ico">🔓</span><b>Снять с охраны</b></button><button class="control" disabled><span class="ico">▶</span><b>Запустить двигатель</b></button><button class="control" disabled><span class="ico">■</span><b>Остановить двигатель</b></button></div>
+  <div class="notice">Управление пока заблокировано: подключение и проверка команд StarLine ES96P ещё не завершены. Эта версия не отправляет команды автомобилю.</div>
+  <div class="foot">CHANGAN · защищённое подключение StarLine</div>
+</main><script>
+async function check(){try{const r=await fetch('/api/health');const d=await r.json();document.getElementById('connection').textContent=d.ok?'Сервер доступен':'Нет связи';document.querySelector('.dot').style.background=d.ok?'#40c982':'#777'}catch(e){document.getElementById('connection').textContent='Сервер недоступен'}}check();
+if('serviceWorker' in navigator) window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+</script></body></html>
